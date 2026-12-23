@@ -1,0 +1,105 @@
+{
+  "file": "05_grocery_receipt.jpg",
+  "engine": "offline",
+  "data": {
+    "document_type": "receipt",
+    "document_number": null,
+    "reference_number": null,
+    "issue_date": "2025-12-07",
+    "issue_date_raw": "07Dec 2025",
+    "due_date": null,
+    "due_date_raw": null,
+    "vendor": {
+      "name": "GREENFIELD MARKET",
+      "address": "Unit 4,Mill Road,Cambridge, Date:07Dec 2025",
+      "tax_id": null
+    },
+    "customer": {
+      "name": null,
+      "address": null,
+      "tax_id": null
+    },
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Wholemeal Bread",
+        "sku": null,
+        "quantity": null,
+        "unit_price": null,
+        "amount": 1.85
+      },
+      {
+        "description": "Free Range Eggs 12",
+        "sku": null,
+        "quantity": null,
+        "unit_price": null,
+        "amount": 3.4
+      },
+      {
+        "description": "0live0il500ml",
+        "sku": null,
+        "quantity": null,
+        "unit_price": null,
+        "amount": 7.25
+      },
+      {
+        "description": "Cheddar400g",
+        "sku": null,
+        "quantity": null,
+        "unit_price": null,
+        "amount": 4.1
+      }
+    ],
+    "subtotal": null,
+    "discount": null,
+    "tax": 0.0,
+    "tax_included": true,
+    "shipping": null,
+    "rounding": null,
+    "total": 16.6,
+    "payment_method": "Card"
+  },
+  "validation": {
+    "status": "valid",
+    "passed": 5,
+    "warnings": 0,
+    "failures": 0,
+    "checks": [
+      {
+        "id": "required_fields",
+        "label": "Required fields present",
+        "status": "pass",
+        "message": "All required fields found",
+        "fields": []
+      },
+      {
+        "id": "total",
+        "label": "Amounts add up to the total",
+        "status": "pass",
+        "message": "16.60 = 16.60, total is 16.60",
+        "fields": []
+      },
+      {
+        "id": "issue_date",
+        "label": "Issue date is a real date",
+        "status": "pass",
+        "message": "2025-12-07",
+        "fields": []
+      },
+      {
+        "id": "currency",
+        "label": "Currency is an ISO code",
+        "status": "pass",
+        "message": "GBP",
+        "fields": []
+      },
+      {
+        "id": "grounding",
+        "label": "Values appear in the document",
+        "status": "pass",
+        "message": "5 amounts and IDs traced back to the source text",
+        "fields": []
+      }
+    ]
+  }
+}

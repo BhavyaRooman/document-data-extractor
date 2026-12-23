@@ -1,0 +1,66 @@
+{
+  "file": "07_email_order.txt",
+  "engine": "offline",
+  "data": {
+    "document_type": "purchase_order",
+    "document_number": null,
+    "reference_number": null,
+    "issue_date": "2025-12-09",
+    "issue_date_raw": "9 December 2025",
+    "due_date": null,
+    "due_date_raw": null,
+    "vendor": {
+      "name": "m",
+      "address": null,
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Subject: Purchase order BT-5521 for next week",
+      "address": "Please treat this as our purchase order, number BT-5521, dated 9 December 2025.",
+      "tax_id": null
+    },
+    "currency": "USD",
+    "line_items": [],
+    "subtotal": null,
+    "discount": null,
+    "tax": null,
+    "tax_included": false,
+    "shipping": null,
+    "rounding": null,
+    "total": null,
+    "payment_method": null
+  },
+  "validation": {
+    "status": "invalid",
+    "passed": 2,
+    "warnings": 0,
+    "failures": 1,
+    "checks": [
+      {
+        "id": "required_fields",
+        "label": "Required fields present",
+        "status": "fail",
+        "message": "Missing: total, line_items, document_number",
+        "fields": [
+          "total",
+          "line_items",
+          "document_number"
+        ]
+      },
+      {
+        "id": "issue_date",
+        "label": "Issue date is a real date",
+        "status": "pass",
+        "message": "2025-12-09",
+        "fields": []
+      },
+      {
+        "id": "currency",
+        "label": "Currency is an ISO code",
+        "status": "pass",
+        "message": "USD",
+        "fields": []
+      }
+    ]
+  }
+}

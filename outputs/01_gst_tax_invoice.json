@@ -1,0 +1,147 @@
+{
+  "file": "01_gst_tax_invoice.pdf",
+  "engine": "offline",
+  "data": {
+    "document_type": "invoice",
+    "document_number": "SOS/25-26/0417",
+    "reference_number": "MLL-PO-2291",
+    "issue_date": "2025-11-18",
+    "issue_date_raw": "18-Nov-2025",
+    "due_date": "2025-12-18",
+    "due_date_raw": "18-Dec-2025",
+    "vendor": {
+      "name": "Sahyadri Office Supplies Pvt Ltd",
+      "address": "14 Residency Road, Bengaluru 560025",
+      "tax_id": "29AABCS4821K1Z5"
+    },
+    "customer": {
+      "name": "Meridian Learning Labs",
+      "address": "88 Senapati Bapat Marg, Pune 411016",
+      "tax_id": "27AADCM7719Q1ZQ"
+    },
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "A4 Copier Paper 75 GSM (Ream)",
+        "sku": "4802",
+        "quantity": 40.0,
+        "unit_price": 285.0,
+        "amount": 11400.0
+      },
+      {
+        "description": "Whiteboard Marker, Black (Box of 10)",
+        "sku": "9608",
+        "quantity": 12.0,
+        "unit_price": 240.0,
+        "amount": 2880.0
+      },
+      {
+        "description": "Ergonomic Mesh Chair",
+        "sku": "9403",
+        "quantity": 6.0,
+        "unit_price": 6450.0,
+        "amount": 38700.0
+      },
+      {
+        "description": "Document Shredder, Cross-cut",
+        "sku": "8472",
+        "quantity": 1.0,
+        "unit_price": 8999.0,
+        "amount": 8999.0
+      }
+    ],
+    "subtotal": 61979.0,
+    "discount": null,
+    "tax": 11156.22,
+    "tax_included": false,
+    "shipping": null,
+    "rounding": -0.22,
+    "total": 73135.0,
+    "payment_method": "NEFT"
+  },
+  "validation": {
+    "status": "valid",
+    "passed": 11,
+    "warnings": 0,
+    "failures": 0,
+    "checks": [
+      {
+        "id": "required_fields",
+        "label": "Required fields present",
+        "status": "pass",
+        "message": "All required fields found",
+        "fields": []
+      },
+      {
+        "id": "line_math",
+        "label": "Quantity × price = line amount",
+        "status": "pass",
+        "message": "4 of 4 lines checked and correct",
+        "fields": []
+      },
+      {
+        "id": "subtotal",
+        "label": "Line items sum to subtotal",
+        "status": "pass",
+        "message": "Lines sum to 61,979.00, subtotal is 61,979.00",
+        "fields": []
+      },
+      {
+        "id": "total",
+        "label": "Amounts add up to the total",
+        "status": "pass",
+        "message": "61,979.00 + 11,156.22 tax + -0.22 rounding = 73,135.00, total is 73,135.00",
+        "fields": []
+      },
+      {
+        "id": "issue_date",
+        "label": "Issue date is a real date",
+        "status": "pass",
+        "message": "2025-11-18",
+        "fields": []
+      },
+      {
+        "id": "due_date",
+        "label": "Due date is a real date",
+        "status": "pass",
+        "message": "2025-12-18",
+        "fields": []
+      },
+      {
+        "id": "date_order",
+        "label": "Due date is not before issue date",
+        "status": "pass",
+        "message": "Issued 2025-11-18, due 2025-12-18",
+        "fields": []
+      },
+      {
+        "id": "currency",
+        "label": "Currency is an ISO code",
+        "status": "pass",
+        "message": "INR",
+        "fields": []
+      },
+      {
+        "id": "vendor_gstin",
+        "label": "Vendor GSTIN check digit",
+        "status": "pass",
+        "message": "29AABCS4821K1Z5",
+        "fields": []
+      },
+      {
+        "id": "customer_gstin",
+        "label": "Customer GSTIN check digit",
+        "status": "pass",
+        "message": "27AADCM7719Q1ZQ",
+        "fields": []
+      },
+      {
+        "id": "grounding",
+        "label": "Values appear in the document",
+        "status": "pass",
+        "message": "8 amounts and IDs traced back to the source text",
+        "fields": []
+      }
+    ]
+  }
+}

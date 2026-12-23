@@ -1,0 +1,126 @@
+{
+  "file": "02_studio_invoice.pdf",
+  "engine": "offline",
+  "data": {
+    "document_type": "invoice",
+    "document_number": "NDS-1088",
+    "reference_number": null,
+    "issue_date": "2025-10-05",
+    "issue_date_raw": "Oct 5, 2025",
+    "due_date": "2025-11-04",
+    "due_date_raw": "Nov 4, 2025",
+    "vendor": {
+      "name": "Northlight Design",
+      "address": "410 Alder Street, Portland, OR 97205, NDS-1088",
+      "tax_id": null
+    },
+    "customer": {
+      "name": "Harbor & Pine Coffee Co.",
+      "address": "77 Wharf Lane, Seattle, WA 98101",
+      "tax_id": null
+    },
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Brand identity workshop",
+        "sku": null,
+        "quantity": 6.0,
+        "unit_price": 150.0,
+        "amount": 900.0
+      },
+      {
+        "description": "Packaging design, 3 variants",
+        "sku": null,
+        "quantity": 24.0,
+        "unit_price": 125.0,
+        "amount": 3000.0
+      },
+      {
+        "description": "Print-ready artwork export",
+        "sku": null,
+        "quantity": 3.5,
+        "unit_price": 100.0,
+        "amount": 350.0
+      }
+    ],
+    "subtotal": 4250.0,
+    "discount": 250.0,
+    "tax": 374.0,
+    "tax_included": false,
+    "shipping": 18.0,
+    "rounding": null,
+    "total": 4392.0,
+    "payment_method": "bank transfer"
+  },
+  "validation": {
+    "status": "valid",
+    "passed": 9,
+    "warnings": 0,
+    "failures": 0,
+    "checks": [
+      {
+        "id": "required_fields",
+        "label": "Required fields present",
+        "status": "pass",
+        "message": "All required fields found",
+        "fields": []
+      },
+      {
+        "id": "line_math",
+        "label": "Quantity × price = line amount",
+        "status": "pass",
+        "message": "3 of 3 lines checked and correct",
+        "fields": []
+      },
+      {
+        "id": "subtotal",
+        "label": "Line items sum to subtotal",
+        "status": "pass",
+        "message": "Lines sum to 4,250.00, subtotal is 4,250.00",
+        "fields": []
+      },
+      {
+        "id": "total",
+        "label": "Amounts add up to the total",
+        "status": "pass",
+        "message": "4,250.00 − 250.00 discount + 374.00 tax + 18.00 shipping = 4,392.00, total is 4,392.00",
+        "fields": []
+      },
+      {
+        "id": "issue_date",
+        "label": "Issue date is a real date",
+        "status": "pass",
+        "message": "2025-10-05",
+        "fields": []
+      },
+      {
+        "id": "due_date",
+        "label": "Due date is a real date",
+        "status": "pass",
+        "message": "2025-11-04",
+        "fields": []
+      },
+      {
+        "id": "date_order",
+        "label": "Due date is not before issue date",
+        "status": "pass",
+        "message": "Issued 2025-10-05, due 2025-11-04",
+        "fields": []
+      },
+      {
+        "id": "currency",
+        "label": "Currency is an ISO code",
+        "status": "pass",
+        "message": "USD",
+        "fields": []
+      },
+      {
+        "id": "grounding",
+        "label": "Values appear in the document",
+        "status": "pass",
+        "message": "6 amounts and IDs traced back to the source text",
+        "fields": []
+      }
+    ]
+  }
+}
