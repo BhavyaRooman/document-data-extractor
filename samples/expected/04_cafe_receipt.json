@@ -3,7 +3,8 @@
   "document_number": "88213",
   "issue_date": "2025-12-14",
   "vendor": {
-    "name": "THE COPPER KETTLE"
+    "name": "THE COPPER KETTLE",
+    "address": "12 Church Street, Bengaluru"
   },
   "currency": "INR",
   "line_items": [

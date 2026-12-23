@@ -47,6 +47,7 @@ def run(document: LoadedDocument, engine: EngineChoice = "auto") -> Result:
 
     source = {"embedded": "PDF text layer", "ocr": "OCR", "plain": "plain text"}[document.text_source]
     step("Read", f"{len(document.text.split())} words from {source}")
+    steps[0].seconds = round(document.seconds, 2)
 
     data: Optional[ExtractedDocument] = None
     used = "offline"

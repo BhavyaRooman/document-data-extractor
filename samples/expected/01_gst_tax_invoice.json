@@ -6,10 +6,12 @@
   "due_date": "2025-12-18",
   "vendor": {
     "name": "Sahyadri Office Supplies Pvt Ltd",
+    "address": "14 Residency Road, Bengaluru 560025",
     "tax_id": "29AABCS4821K1Z5"
   },
   "customer": {
     "name": "Meridian Learning Labs",
+    "address": "88 Senapati Bapat Marg, Pune 411016",
     "tax_id": "27AADCM7719Q1ZQ"
   },
   "currency": "INR",

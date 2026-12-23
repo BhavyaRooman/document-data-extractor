@@ -10,7 +10,7 @@
     "due_date": null,
     "due_date_raw": null,
     "vendor": {
-      "name": "m",
+      "name": null,
       "address": null,
       "tax_id": null
     },
@@ -40,8 +40,9 @@
         "id": "required_fields",
         "label": "Required fields present",
         "status": "fail",
-        "message": "Missing: total, line_items, document_number",
+        "message": "Missing: vendor.name, total, line_items, document_number",
         "fields": [
+          "vendor.name",
           "total",
           "line_items",
           "document_number"

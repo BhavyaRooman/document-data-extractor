@@ -5,10 +5,12 @@
   "due_date": "2025-09-17",
   "vendor": {
     "name": "Van der Berg Fietsen B.V.",
+    "address": "Prinsengracht 210, 1016 HD Amsterdam",
     "tax_id": "NL861234567B01"
   },
   "customer": {
-    "name": "Radwerk Koeln GmbH"
+    "name": "Radwerk Koeln GmbH",
+    "address": "Aachener Str. 51, 50674 Koeln"
   },
   "currency": "EUR",
   "line_items": [

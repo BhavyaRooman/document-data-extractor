@@ -5,6 +5,7 @@ from __future__ import annotations
 import base64
 import io
 import threading
+import time
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -36,6 +37,7 @@ class LoadedDocument:
     data: bytes = b""
     mime: str = "text/plain"
     pages: list[Image.Image] = field(default_factory=list)
+    seconds: float = 0.0  # time spent reading, including OCR
 
     def previews(self) -> list[str]:
         """Pages as JPEG data URLs for the UI."""
@@ -118,6 +120,13 @@ def _load_image(name: str, data: bytes) -> LoadedDocument:
 
 
 def load_bytes(name: str, data: bytes) -> LoadedDocument:
+    start = time.perf_counter()
+    document = _load(name, data)
+    document.seconds = time.perf_counter() - start
+    return document
+
+
+def _load(name: str, data: bytes) -> LoadedDocument:
     """Detect the type from the content, not from the file extension."""
     if not data:
         raise LoadError("The file is empty")

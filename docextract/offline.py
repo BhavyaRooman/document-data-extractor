@@ -102,7 +102,7 @@ def _party(block: list[str]) -> Party:
     text = " ".join(block)
     gstin = GSTIN_RE.search(text)
     vat = re.search(r"(?:VAT|TAX|EIN)\s*(?:ID|NO\.?|REG)\s*:?\s*([A-Z]{0,2}[\dA-Z\-]{8,})", text, re.I)
-    address = [b for b in block[1:3] if re.search(r"\d", b) and not re.search(r"gstin|vat id|tax id", b, re.I)]
+    address = [b for b in block[1:3] if re.search(r"\d", b) and "," in b and not re.search(r"gstin|vat id|tax id", b, re.I)]
     return Party(name=block[0], address=", ".join(address) or None,
                  tax_id=gstin.group() if gstin else vat.group(1) if vat else None)
 

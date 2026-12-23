@@ -4,10 +4,12 @@
   "issue_date": "2025-11-12",
   "due_date": "2025-12-12",
   "vendor": {
-    "name": "Northlight Design Studio"
+    "name": "Northlight Design Studio",
+    "address": "410 Alder Street, Portland, OR 97205"
   },
   "customer": {
-    "name": "Harbor & Pine Coffee Co."
+    "name": "Harbor & Pine Coffee Co.",
+    "address": "77 Wharf Lane, Seattle, WA 98101"
   },
   "currency": "USD",
   "line_items": [

@@ -4,10 +4,12 @@
   "issue_date": "2025-12-02",
   "due_date": "2025-12-20",
   "vendor": {
-    "name": "Trinetra Components LLP"
+    "name": "Trinetra Components LLP",
+    "address": "5 Peenya Phase II, Bengaluru 560058"
   },
   "customer": {
-    "name": "Kaveri Robotics Ltd"
+    "name": "Kaveri Robotics Ltd",
+    "address": "Plot 9, SIPCOT Industrial Park, Chennai 602105"
   },
   "currency": "INR",
   "line_items": [

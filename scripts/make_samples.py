@@ -87,8 +87,8 @@ def gst_invoice():
     c.save()
     expect("01_gst_tax_invoice", document_type="invoice", document_number="SOS/25-26/0417",
            reference_number="MLL-PO-2291", issue_date="2025-11-18", due_date="2025-12-18",
-           vendor={"name": "Sahyadri Office Supplies Pvt Ltd", "tax_id": seller},
-           customer={"name": "Meridian Learning Labs", "tax_id": buyer}, currency="INR",
+           vendor={"name": "Sahyadri Office Supplies Pvt Ltd", "address": "14 Residency Road, Bengaluru 560025", "tax_id": seller},
+           customer={"name": "Meridian Learning Labs", "address": "88 Senapati Bapat Marg, Pune 411016", "tax_id": buyer}, currency="INR",
            line_items=rows, subtotal=61979.0, tax=11156.22, rounding=-0.22, total=73135.0)
 
 
@@ -135,7 +135,8 @@ def studio_invoice(path, number, issued, due, total, tax=374.0):
 def studio_expect(name, rows, **changes):
     expect(name, **(dict(
         document_type="invoice", document_number="NDS-1088", issue_date="2025-10-05", due_date="2025-11-04",
-        vendor={"name": "Northlight Design Studio"}, customer={"name": "Harbor & Pine Coffee Co."},
+        vendor={"name": "Northlight Design Studio", "address": "410 Alder Street, Portland, OR 97205"},
+        customer={"name": "Harbor & Pine Coffee Co.", "address": "77 Wharf Lane, Seattle, WA 98101"},
         currency="USD", line_items=rows, subtotal=4250.0, discount=250.0, tax=374.0,
         shipping=18.0, total=4392.0) | changes))
 
@@ -171,8 +172,8 @@ Payment by SEPA transfer.
 """, "utf-8")
     expect("03_euro_invoice", document_type="invoice", document_number="2025-00731",
            issue_date="2025-09-03", due_date="2025-09-17",
-           vendor={"name": "Van der Berg Fietsen B.V.", "tax_id": "NL861234567B01"},
-           customer={"name": "Radwerk Koeln GmbH"}, currency="EUR",
+           vendor={"name": "Van der Berg Fietsen B.V.", "address": "Prinsengracht 210, 1016 HD Amsterdam", "tax_id": "NL861234567B01"},
+           customer={"name": "Radwerk Koeln GmbH", "address": "Aachener Str. 51, 50674 Koeln"}, currency="EUR",
            line_items=items(("City bike frame, 54 cm", None, 5, 389.0, 1945.0),
                             ("Hydraulic brake set", None, 10, 74.5, 745.0),
                             ("LED front light", None, 20, 18.95, 379.0)),
@@ -222,7 +223,7 @@ def receipts():
         ("Round off", "-0.26"), ("TOTAL Rs.", "467.00"), "-", ("Paid by", "UPI"), "Thank you, visit again"],
         1.0, 2500)
     expect("04_cafe_receipt", document_type="receipt", document_number="88213", issue_date="2025-12-14",
-           vendor={"name": "THE COPPER KETTLE"}, currency="INR",
+           vendor={"name": "THE COPPER KETTLE", "address": "12 Church Street, Bengaluru"}, currency="INR",
            line_items=items(("Masala Chai", None, 2, 60.0, 120.0), ("Veg Club Sandwich", None, 1, 220.0, 220.0),
                             ("Butter Cookie", None, 3, 35.0, 105.0)),
            subtotal=445.0, tax=22.26, rounding=-0.26, total=467.0, payment_method="UPI")
@@ -233,7 +234,7 @@ def receipts():
         ("Cheddar 400g", "4.10"), "-", ("TOTAL GBP", "16.60"),
         ("VAT included", "0.00"), ("Card", "16.60"), "Prices include VAT"], -0.8, 1800, 560)
     expect("05_grocery_receipt", document_type="receipt", issue_date="2025-12-07",
-           vendor={"name": "GREENFIELD MARKET"}, currency="GBP",
+           vendor={"name": "GREENFIELD MARKET", "address": "Unit 4, Mill Road, Cambridge"}, currency="GBP",
            line_items=items(("Wholemeal Bread", None, None, None, 1.85), ("Free Range Eggs 12", None, None, None, 3.4),
                             ("Olive Oil 500ml", None, None, None, 7.25), ("Cheddar 400g", None, None, None, 4.1)),
            total=16.6, payment_method="Card")
@@ -278,8 +279,8 @@ def purchase_order():
         text(c, 545, y, v, 9, k.startswith("Order"), "r")
     c.save()
     expect("06_purchase_order", document_type="purchase_order", document_number="KR-PO-7750",
-           issue_date="2025-12-02", due_date="2025-12-20", vendor={"name": "Trinetra Components LLP"},
-           customer={"name": "Kaveri Robotics Ltd"}, currency="INR", line_items=rows, subtotal=74910.0,
+           issue_date="2025-12-02", due_date="2025-12-20", vendor={"name": "Trinetra Components LLP", "address": "5 Peenya Phase II, Bengaluru 560058"},
+           customer={"name": "Kaveri Robotics Ltd", "address": "Plot 9, SIPCOT Industrial Park, Chennai 602105"}, currency="INR", line_items=rows, subtotal=74910.0,
            tax=13483.8, shipping=1500.0, total=89893.8)
 
 
