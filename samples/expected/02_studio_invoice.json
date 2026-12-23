@@ -1,0 +1,41 @@
+{
+  "document_type": "invoice",
+  "document_number": "NDS-1088",
+  "issue_date": "2025-10-05",
+  "due_date": "2025-11-04",
+  "vendor": {
+    "name": "Northlight Design Studio"
+  },
+  "customer": {
+    "name": "Harbor & Pine Coffee Co."
+  },
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Brand identity workshop",
+      "sku": null,
+      "quantity": 6,
+      "unit_price": 150.0,
+      "amount": 900.0
+    },
+    {
+      "description": "Packaging design, 3 variants",
+      "sku": null,
+      "quantity": 24,
+      "unit_price": 125.0,
+      "amount": 3000.0
+    },
+    {
+      "description": "Print-ready artwork export",
+      "sku": null,
+      "quantity": 3.5,
+      "unit_price": 100.0,
+      "amount": 350.0
+    }
+  ],
+  "subtotal": 4250.0,
+  "discount": 250.0,
+  "tax": 374.0,
+  "shipping": 18.0,
+  "total": 4392.0
+}

@@ -1,0 +1,31 @@
+{
+  "document_type": "purchase_order",
+  "document_number": "BT-5521",
+  "issue_date": "2025-12-09",
+  "due_date": "2025-12-16",
+  "vendor": {
+    "name": "Farida's Woodcraft"
+  },
+  "customer": {
+    "name": "Birch Table Restaurant Group"
+  },
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "walnut serving boards",
+      "sku": null,
+      "quantity": 30,
+      "unit_price": 22.0,
+      "amount": 660.0
+    },
+    {
+      "description": "linen aprons",
+      "sku": null,
+      "quantity": 12,
+      "unit_price": 18.5,
+      "amount": 222.0
+    }
+  ],
+  "shipping": 40.0,
+  "total": 922.0
+}

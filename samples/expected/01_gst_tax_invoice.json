@@ -1,0 +1,50 @@
+{
+  "document_type": "invoice",
+  "document_number": "SOS/25-26/0417",
+  "reference_number": "MLL-PO-2291",
+  "issue_date": "2025-11-18",
+  "due_date": "2025-12-18",
+  "vendor": {
+    "name": "Sahyadri Office Supplies Pvt Ltd",
+    "tax_id": "29AABCS4821K1Z5"
+  },
+  "customer": {
+    "name": "Meridian Learning Labs",
+    "tax_id": "27AADCM7719Q1ZQ"
+  },
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "A4 Copier Paper 75 GSM (Ream)",
+      "sku": "4802",
+      "quantity": 40,
+      "unit_price": 285.0,
+      "amount": 11400.0
+    },
+    {
+      "description": "Whiteboard Marker, Black (Box of 10)",
+      "sku": "9608",
+      "quantity": 12,
+      "unit_price": 240.0,
+      "amount": 2880.0
+    },
+    {
+      "description": "Ergonomic Mesh Chair",
+      "sku": "9403",
+      "quantity": 6,
+      "unit_price": 6450.0,
+      "amount": 38700.0
+    },
+    {
+      "description": "Document Shredder, Cross-cut",
+      "sku": "8472",
+      "quantity": 1,
+      "unit_price": 8999.0,
+      "amount": 8999.0
+    }
+  ],
+  "subtotal": 61979.0,
+  "tax": 11156.22,
+  "rounding": -0.22,
+  "total": 73135.0
+}

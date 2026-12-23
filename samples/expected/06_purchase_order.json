@@ -1,0 +1,40 @@
+{
+  "document_type": "purchase_order",
+  "document_number": "KR-PO-7750",
+  "issue_date": "2025-12-02",
+  "due_date": "2025-12-20",
+  "vendor": {
+    "name": "Trinetra Components LLP"
+  },
+  "customer": {
+    "name": "Kaveri Robotics Ltd"
+  },
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "NEMA 17 Stepper Motor",
+      "sku": "TC-1701",
+      "quantity": 50,
+      "unit_price": 845.0,
+      "amount": 42250.0
+    },
+    {
+      "description": "Limit Switch, Roller Lever",
+      "sku": "TC-0338",
+      "quantity": 200,
+      "unit_price": 38.5,
+      "amount": 7700.0
+    },
+    {
+      "description": "Aluminium Extrusion 20x20, 1 m",
+      "sku": "TC-2020",
+      "quantity": 80,
+      "unit_price": 312.0,
+      "amount": 24960.0
+    }
+  ],
+  "subtotal": 74910.0,
+  "tax": 13483.8,
+  "shipping": 1500.0,
+  "total": 89893.8
+}

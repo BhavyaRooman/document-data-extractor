@@ -1,0 +1,26 @@
+Van der Berg Fietsen B.V.
+Prinsengracht 210, 1016 HD Amsterdam
+VAT ID: NL861234567B01
+
+INVOICE
+
+Invoice number: 2025-00731
+Invoice date:   03.09.2025
+Due date:       17.09.2025
+
+Bill to:
+Radwerk Koeln GmbH
+Aachener Str. 51, 50674 Koeln
+
+Description                      Qty     Unit price       Amount
+----------------------------------------------------------------
+City bike frame, 54 cm             5         389,00     1.945,00
+Hydraulic brake set               10          74,50       745,00
+LED front light                   20          18,95       379,00
+----------------------------------------------------------------
+Subtotal                                                3.069,00
+VAT 21%                                                   644,49
+Shipping                                                   95,00
+Total EUR                                               3.808,49
+
+Payment by SEPA transfer.

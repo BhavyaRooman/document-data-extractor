@@ -1,0 +1,40 @@
+{
+  "document_type": "receipt",
+  "issue_date": "2025-12-07",
+  "vendor": {
+    "name": "GREENFIELD MARKET"
+  },
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Wholemeal Bread",
+      "sku": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 1.85
+    },
+    {
+      "description": "Free Range Eggs 12",
+      "sku": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 3.4
+    },
+    {
+      "description": "Olive Oil 500ml",
+      "sku": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 7.25
+    },
+    {
+      "description": "Cheddar 400g",
+      "sku": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": 4.1
+    }
+  ],
+  "total": 16.6,
+  "payment_method": "Card"
+}
