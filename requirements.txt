@@ -1,0 +1,17 @@
+# Runtime
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+python-dotenv==1.2.4
+google-genai==3.12.0
+pdfplumber==0.11.11
+pypdfium2==5.16.0
+pillow==13.0.0
+numpy==2.4.6
+rapidocr-onnxruntime==1.4.4
+
+# Sample generation and tests
+reportlab==5.2.0
+pytest==9.2.0
+httpx==0.29.0
