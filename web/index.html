@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Data Extractor</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231d3fbb'/><path d='M4 8l3 3 5-6' stroke='white' stroke-width='2' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Document Data Extractor</h1>
+  <label class="engine">Engine
+    <select id="engine">
+      <option value="auto">Automatic</option>
+      <option value="gemini">Gemini</option>
+      <option value="offline">Offline rules</option>
+    </select>
+  </label>
+  <span id="engineNote" class="note"></span>
+</header>
+
+<main>
+  <aside>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt" class="hidden-input">
+      <strong>Choose a document</strong>
+      <span>or drop it here. PDF, photo or text, up to 15 MB</span>
+    </label>
+    <h2>Sample documents</h2>
+    <ul id="samples"></ul>
+  </aside>
+
+  <section class="paper" id="paper" aria-label="Document preview">
+    <p class="empty">Pick a sample or add your own document to see it here.</p>
+  </section>
+
+  <section class="result" aria-live="polite">
+    <div id="message" class="message">Extracted fields and checks will appear here.</div>
+    <div id="result" hidden>
+      <div class="verdict" id="verdict"></div>
+      <ol class="steps" id="steps"></ol>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="fields" aria-selected="true">Fields</button>
+        <button role="tab" data-tab="checks" aria-selected="false">Checks</button>
+        <button role="tab" data-tab="json" aria-selected="false">JSON</button>
+        <span class="spacer"></span>
+        <button id="copy" class="action">Copy JSON</button>
+        <button id="download" class="action">Download JSON</button>
+      </div>
+      <div id="tab-fields" role="tabpanel"></div>
+      <div id="tab-checks" role="tabpanel" hidden></div>
+      <pre id="tab-json" role="tabpanel" hidden></pre>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
